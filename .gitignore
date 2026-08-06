@@ -1,0 +1,35 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Firebase configuration (keep the real project key local)
+/app/google-services.json
+/app/src/main/assets/google-services.json
+
+# Android Studio and build outputs
+/.kotlin/
+/.idea/
+/.gradle/
+/app/build/
+
+# Local packages and release files
+*.apk
+*.aab
+*.zip
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
