@@ -37,6 +37,7 @@ dependencies {
     implementation("androidx.recyclerview:recyclerview:1.3.0")
     implementation("com.github.PhilJay:MPAndroidChart:3.1.0")
 
+    implementation(platform("org.jetbrains.kotlin:kotlin-bom:1.8.22"))
     implementation(platform("com.google.firebase:firebase-bom:32.1.0"))
     implementation("com.google.firebase:firebase-auth")
     implementation("com.google.firebase:firebase-firestore")
