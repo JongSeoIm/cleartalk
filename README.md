@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/TextToSpeech-5C6BC0?style=flat-square" alt="Android TextToSpeech">
 </p>
 
-- 진행 기간: 2024.09–2024.12
+- 진행 기간: 2024.08–2024.11
 - 참여 인원: 5명
 
 ## 문제와 목적
