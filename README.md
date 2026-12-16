@@ -70,3 +70,7 @@
 - 학습 성취도 화면은 최종 발표 자료에 포함된 화면이며, 현재 공개 코드에서는 저장 기록을 차트로 연결하는 로직을 확인할 수 없습니다.
 - 음성 입력과 재생에는 Android [SpeechRecognizer](https://developer.android.com/reference/android/speech/SpeechRecognizer), [TextToSpeech](https://developer.android.com/reference/android/speech/tts/TextToSpeech)를 사용합니다.
 - 인증과 데이터 저장에는 [Firebase Authentication](https://firebase.google.com/docs/auth/android/password-auth), [Cloud Firestore](https://firebase.google.com/docs/firestore)를 사용합니다.
+
+---
+
+© 2024 ClearTalk 프로젝트 참여자. All rights reserved. 자세한 내용은 [LICENSE](LICENSE)를 참고하세요.
